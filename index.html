@@ -2,235 +2,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Portfolio</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #0b1120;
-    color: white;
-}
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 22px 8%;
-    background: #111b30;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-.logo {
-    color: #00d9ff;
-    font-size: 25px;
-    font-weight: bold;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-}
-
-nav a:hover {
-    color: #00d9ff;
-}
-
-section {
-    padding: 80px 10%;
-    text-align: center;
-}
-
-.home {
-    min-height: 85vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background: linear-gradient(135deg,#111b30,#172c4a);
-}
-
-.home h1 {
-    font-size: 48px;
-    margin-bottom: 20px;
-}
-
-.home span {
-    color: #00d9ff;
-}
-
-.home p {
-    color: #cbd5e1;
-    font-size: 18px;
-    margin-bottom: 30px;
-}
-
-.btn {
-    display: inline-block;
-    background: #00d9ff;
-    color: #07111f;
-    padding: 13px 28px;
-    border-radius: 25px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-h2 {
-    color: #00d9ff;
-    font-size: 32px;
-    margin-bottom: 25px;
-}
-
-.about p {
-    color: #cbd5e1;
-    line-height: 1.8;
-}
-
-.skills-container,
-.projects-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-.card {
-    background: #17243a;
-    padding: 25px;
-    border-radius: 12px;
-    width: 220px;
-    border: 1px solid #263b59;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-    border-color: #00d9ff;
-}
-
-.card h3 {
-    color: #00d9ff;
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: #cbd5e1;
-    line-height: 1.6;
-}
-
-.education p {
-    line-height: 2;
-    color: #cbd5e1;
-}
-
-.contact p {
-    color: #cbd5e1;
-    margin-bottom: 25px;
-}
-
-footer {
-    background: #111b30;
-    text-align: center;
-    padding: 25px;
-    color: #94a3b8;
-}
-
-@media(max-width:600px) {
-    nav {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav a {
-        margin: 5px;
-        font-size: 13px;
-    }
-
-    .home h1 {
-        font-size: 34px;
-    }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildlife World Zoo</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<nav>
-    <div class="logo">MyPortfolio.</div>
-    <div>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </div>
-</nav>
-
-<section class="home" id="home">
-    <h1>Hello, I'm <span>Your Name</span></h1>
-    <p>B.Tech IT Student | Web Development Learner</p>
-    <a href="#about" class="btn">Explore My Website</a>
-</section>
-
-<section class="about" id="about">
-    <h2>About Me</h2>
-    <p>
-        Hello! I am an Information Technology student.
-        I am interested in programming and web development.
-        I enjoy learning new technologies and building projects.
-    </p>
-</section>
-
-<section id="skills">
-    <h2>My Skills</h2>
-    <div class="skills-container">
-        <div class="card"><h3>HTML</h3><p>Web Page Structure</p></div>
-        <div class="card"><h3>CSS</h3><p>Website Designing</p></div>
-        <div class="card"><h3>Java</h3><p>Basic Programming</p></div>
-        <div class="card"><h3>Canva</h3><p>Creative Designing</p></div>
-    </div>
-</section>
-
-<section id="projects">
-    <h2>My Projects</h2>
-    <div class="projects-container">
-        <div class="card">
-            <h3>Portfolio Website</h3>
-            <p>My personal website using HTML and CSS.</p>
+<header>
+    <nav class="navbar">
+        <h2>🦁 Wildlife World</h2>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#animals">Animals</a>
+            <a href="#admin">Manage Animals</a>
         </div>
-        <div class="card">
-            <h3>Web Design</h3>
-            <p>A simple responsive website design.</p>
-        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Explore The Wildlife World</h1>
+        <p>Discover amazing animals and explore the beauty of nature.</p>
+        <a href="#animals" class="hero-btn">Explore Animals</a>
     </div>
 </section>
 
-<section class="education">
-    <h2>Education</h2>
-    <p>B.Tech – Information Technology</p>
-    <p>Nandha College of Technology</p>
+<section class="stats">
+    <div class="stat-card">
+        <h2 id="totalAnimals">0</h2>
+        <p>Total Animals</p>
+    </div>
+    <div class="stat-card">
+        <h2 id="totalSpecies">0</h2>
+        <p>Total Species</p>
+    </div>
+    <div class="stat-card">
+        <h2 id="totalCategories">0</h2>
+        <p>Categories</p>
+    </div>
 </section>
 
-<section class="contact" id="contact">
-    <h2>Contact Me</h2>
-    <p>Thank you for visiting my portfolio!</p>
-    <a href="mailto:yourmail@gmail.com" class="btn">Email Me</a>
+<section class="animal-section" id="animals">
+    <h1>Discover Our Animals 🐾</h1>
+    <p class="subtitle">Find your favourite wildlife animals</p>
+
+    <div class="controls">
+        <input type="text" id="searchInput"
+               placeholder="Search animals...">
+
+        <select id="categoryFilter">
+            <option value="All">All Categories</option>
+            <option value="Mammals">Mammals</option>
+            <option value="Birds">Birds</option>
+            <option value="Reptiles">Reptiles</option>
+        </select>
+    </div>
+
+    <div class="animal-grid" id="animalGrid"></div>
+</section>
+
+<section class="admin-section" id="admin">
+    <h1>Manage Zoo Animals</h1>
+    <p>Add new animals to the zoo inventory.</p>
+
+    <form id="animalForm">
+        <input type="text" id="animalName"
+               placeholder="Animal name" required>
+
+        <input type="number" id="animalCount"
+               placeholder="Quantity" min="1" required>
+
+        <select id="animalCategory" required>
+            <option value="">Select Category</option>
+            <option value="Mammals">Mammals</option>
+            <option value="Birds">Birds</option>
+            <option value="Reptiles">Reptiles</option>
+        </select>
+
+        <input type="text" id="animalImage"
+               placeholder="Image URL (optional)">
+
+        <button type="submit">Add Animal</button>
+    </form>
 </section>
 
 <footer>
-    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    <h3>🦁 Wildlife World</h3>
+    <p>Protect Wildlife | Save Nature | Love Animals</p>
+    <p>© 2026 Wildlife World. All Rights Reserved.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

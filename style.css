@@ -1,9 +1,11 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 
 html {
@@ -11,12 +13,13 @@ html {
 }
 
 body {
-    background: #f4f8f2;
-    color: #263629;
+    background: #f4f7f0;
+    color: #20352a;
 }
 
+/* NAVBAR */
 .navbar {
-    background: #123d28;
+    background: #102c20;
     color: white;
     padding: 18px 7%;
     display: flex;
@@ -28,232 +31,339 @@ body {
 
 .navbar h2 {
     font-size: 25px;
+    letter-spacing: 1px;
 }
 
 .nav-links {
     display: flex;
-    gap: 25px;
+    gap: 28px;
 }
 
 .nav-links a {
     color: white;
     text-decoration: none;
-    font-weight: bold;
+    font-size: 14px;
+    transition: .3s;
 }
 
 .nav-links a:hover {
-    color: #a8e6a0;
+    color: #a5e6a5;
 }
 
+/* HERO */
 .hero {
-    min-height: 420px;
+    min-height: 550px;
     background:
-    linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
-    url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1600")
-    center/cover;
+      linear-gradient(90deg, rgba(5,25,15,.85), rgba(5,25,15,.12)),
+      url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1800&auto=format&fit=crop")
+      center/cover;
     display: flex;
     align-items: center;
-    justify-content: center;
-    text-align: center;
+    padding: 60px 9%;
     color: white;
-    padding: 30px;
+}
+
+.hero-content {
+    max-width: 650px;
 }
 
 .hero-content h1 {
-    font-size: 45px;
-    margin-bottom: 15px;
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 20px;
 }
 
 .hero-content p {
-    font-size: 18px;
-    margin-bottom: 25px;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
 }
 
 .hero-btn {
     display: inline-block;
-    background: #58a65c;
-    color: white;
-    padding: 13px 25px;
-    border-radius: 7px;
+    background: #b4dc72;
+    color: #173c27;
+    padding: 14px 28px;
+    border-radius: 30px;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 700;
+    transition: .3s;
 }
 
 .hero-btn:hover {
-    background: #347d3b;
+    background: white;
+    transform: translateY(-3px);
 }
 
+/* STATISTICS */
 .stats {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    padding: 35px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 45px 8%;
+    margin-top: -5px;
 }
 
 .stat-card {
     background: white;
-    width: 220px;
-    padding: 25px;
     text-align: center;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px #00000015;
+    padding: 28px 15px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #183d2510;
+    border-bottom: 4px solid #70a85d;
 }
 
 .stat-card h2 {
-    color: #247443;
-    font-size: 35px;
-    margin-bottom: 8px;
+    color: #337b42;
+    font-size: 38px;
+    margin-bottom: 5px;
 }
 
-.animal-section,
-.admin-section {
-    padding: 50px 7%;
+/* ANIMAL SECTION */
+.animal-section {
+    padding: 65px 7%;
     text-align: center;
 }
 
 .animal-section h1,
 .admin-section h1 {
-    font-size: 30px;
-    color: #174c30;
+    font-size: 34px;
+    color: #194b2c;
 }
 
 .subtitle {
+    color: #718073;
     margin-top: 10px;
-    color: #657367;
 }
 
 .controls {
     display: flex;
     justify-content: center;
     gap: 15px;
-    margin: 30px 0;
+    margin: 35px 0;
     flex-wrap: wrap;
 }
 
 .controls input,
-.controls select,
-#animalForm input,
-#animalForm select {
-    padding: 13px;
-    border: 1px solid #ccc;
-    border-radius: 7px;
-    font-size: 15px;
+.controls select {
+    background: white;
+    border: 1px solid #d9e2d7;
+    padding: 15px 20px;
+    border-radius: 30px;
+    font-size: 14px;
     outline: none;
 }
 
 .controls input {
-    width: 280px;
+    width: 320px;
 }
 
+.controls input:focus,
+.controls select:focus {
+    border-color: #4c9657;
+}
+
+/* ANIMAL CARDS */
 .animal-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+    gap: 28px;
+    text-align: left;
 }
 
 .animal-card {
     background: white;
-    border-radius: 12px;
+    border-radius: 18px;
     overflow: hidden;
-    box-shadow: 0 4px 12px #00000015;
-    transition: transform .3s;
-    text-align: left;
+    box-shadow: 0 8px 25px #173d2512;
+    transition: .35s;
 }
 
 .animal-card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-9px);
+    box-shadow: 0 15px 35px #173d2530;
 }
 
 .animal-card img {
     width: 100%;
-    height: 190px;
+    height: 230px;
     object-fit: cover;
+    display: block;
+    background: #dce9d9;
 }
 
 .animal-info {
-    padding: 18px;
+    padding: 20px;
 }
 
 .animal-info h3 {
-    color: #205c37;
-    margin-bottom: 10px;
-    font-size: 21px;
+    font-size: 22px;
+    color: #1c5430;
+    margin-bottom: 12px;
 }
 
 .animal-info p {
-    margin: 7px 0;
-    color: #59645b;
+    font-size: 14px;
+    color: #657366;
+    margin: 8px 0;
+}
+
+.animal-info p strong {
+    color: #284d33;
+}
+
+.animal-info button {
+    border: none;
+    border-radius: 25px;
+    padding: 10px 18px;
+    margin: 12px 7px 0 0;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .3s;
 }
 
 .delete-btn {
-    background: #d94343;
-    color: white;
-    border: none;
-    padding: 9px 15px;
-    margin-top: 12px;
-    border-radius: 5px;
-    cursor: pointer;
+    background: #ffe7e3;
+    color: #bc3b32;
 }
 
 .delete-btn:hover {
-    background: #a92323;
+    background: #bc3b32;
+    color: white;
 }
 
+.details-btn {
+    background: #e1f0dc;
+    color: #27623a;
+}
+
+.details-btn:hover {
+    background: #27623a;
+    color: white;
+}
+
+/* ADMIN */
 .admin-section {
-    background: #e5f0e4;
+    background: #e6f0e3;
+    padding: 65px 7%;
+    text-align: center;
 }
 
 #animalForm {
-    max-width: 600px;
-    margin: 25px auto 0;
+    max-width: 580px;
+    margin: 30px auto 0;
     display: grid;
     gap: 15px;
 }
 
+#animalForm input,
+#animalForm select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d0dfce;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+}
+
 #animalForm button {
-    padding: 14px;
-    background: #205d37;
-    color: white;
+    padding: 15px;
     border: none;
-    border-radius: 7px;
-    font-size: 16px;
+    border-radius: 9px;
+    background: #205c36;
+    color: white;
+    font-weight: 700;
     cursor: pointer;
 }
 
 #animalForm button:hover {
-    background: #123d28;
+    background: #102c20;
 }
 
-footer {
-    background: #123d28;
-    color: white;
-    text-align: center;
-    padding: 25px;
+/* DETAILS POPUP */
+.animal-modal {
+    position: fixed;
+    inset: 0;
+    background: #000b;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+}
+
+.modal-content img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.modal-text {
+    padding: 22px;
     line-height: 2;
 }
 
-@media (max-width: 600px) {
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+footer {
+    background: #102c20;
+    color: white;
+    padding: 35px 15px;
+    text-align: center;
+    line-height: 2;
+}
+
+/* MOBILE */
+@media(max-width: 650px) {
     .navbar {
         justify-content: center;
     }
 
     .nav-links {
-        gap: 13px;
-        flex-wrap: wrap;
+        gap: 15px;
         justify-content: center;
+        flex-wrap: wrap;
     }
 
-    .hero-content h1 {
-        font-size: 32px;
+    .hero {
+        min-height: 450px;
+        text-align: center;
+        justify-content: center;
+        padding: 35px 20px;
     }
 
-    .controls {
-        flex-direction: column;
+    .stats {
+        grid-template-columns: 1fr;
+        padding: 25px;
     }
 
     .controls input,
     .controls select {
         width: 100%;
+    }
+
+    .animal-section h1,
+    .admin-section h1 {
+        font-size: 27px;
     }
 }
